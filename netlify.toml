@@ -1,0 +1,8 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+[build]
+  command = "unzip -oq DOC-20261230-WA0010.zip && cd Nam-jap-main && npm ci --include=dev && npm run build"
+  publish = "Nam-jap-main/dist"
+
+[build.environment]
+  NODE_VERSION = "22"
